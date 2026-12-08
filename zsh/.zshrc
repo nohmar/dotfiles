@@ -39,3 +39,5 @@ compctl -g '~/.teamocil/*(:t:r)' teamocil
 export PATH="${ASDF_DATA_DIR:-$HOME/.asdf}/shims:$PATH"
 fpath=(${ASDF_DATA_DIR:-$HOME/.asdf}/completions $fpath)
 typeset -U fpath
+
+if command -v wt >/dev/null 2>&1; then eval "$(command wt config shell init zsh)"; fi

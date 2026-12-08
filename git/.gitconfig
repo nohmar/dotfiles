@@ -48,6 +48,6 @@
   changed      = blue
   untracked    = cyan bold
 [commit]
-	gpgsign = true
+	gpgsign = false
 [hub]
 	protocol = ssh
